@@ -37,4 +37,8 @@ public:
     TSharedPtr<FUICommandInfo> About;
     TSharedPtr<FUICommandInfo> GenerateIntelliSense;
     TSharedPtr<FUICommandInfo> RevealInExplorer;
+
+    // add by om
+    TSharedPtr<FUICommandInfo> ExportBlueprintJson;
+    TSharedPtr<FUICommandInfo> ExportBlueprintLua;
 };

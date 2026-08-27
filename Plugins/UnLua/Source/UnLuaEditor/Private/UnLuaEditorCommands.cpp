@@ -29,6 +29,9 @@ void FUnLuaEditorCommands::RegisterCommands()
     UI_COMMAND(About, "About", "About this version", EUserInterfaceActionType::Button, FInputChord());
     UI_COMMAND(GenerateIntelliSense, "Generate IntelliSense", "Generate intelliSense files", EUserInterfaceActionType::Button, FInputChord());
     UI_COMMAND(RevealInExplorer, "Reveal in Explorer", "Reveal lua file in explorer", EUserInterfaceActionType::Button, FInputChord());
+    // add by om
+    UI_COMMAND(ExportBlueprintJson, "Export BP Json", "Export blueprint data to JSON file", EUserInterfaceActionType::Button, FInputChord());
+    UI_COMMAND(ExportBlueprintLua, "Export Lua Annotate", "Export blueprint JSON and generate Lua annotation file", EUserInterfaceActionType::Button, FInputChord());
 }
 
 #undef LOCTEXT_NAMESPACE
